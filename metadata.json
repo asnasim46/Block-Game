@@ -1,0 +1,5 @@
+{
+  "name": "Neon Block Puzzle",
+  "description": "A modern, high-performance falling-block puzzle game with SRS rotation, ghost pieces, and hold queue.",
+  "requestFramePermissions": []
+}
